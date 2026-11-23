@@ -1,6 +1,7 @@
 {
   "$schema": "https://unpkg.com/oh-my-opencode-slim@latest/oh-my-opencode-slim.schema.json",
-  "preset": "kimi",
+  "preset": "zai",
+  "disabled_agents": [],
   "presets": {
     "openai": {
       "orchestrator": {
@@ -102,6 +103,43 @@
       },
       "observer": {
         "model": "kimi-code-plan-global/k3",
+        "variant": "low",
+        "skills": []
+      }
+    },
+    "zai": {
+      "orchestrator": {
+        "model": "zai-coding-plan/glm-5.4",
+        "variant": "high",
+        "skills": [
+          "*"
+        ]
+      },
+      "oracle": {
+        "model": "zai-coding-plan/glm-5.4",
+        "variant": "max",
+        "skills": [
+          "simplify",
+          "verification-planning"
+        ]
+      },
+      "explorer": {
+        "model": "zai-coding-plan/glm-5.3-flash",
+        "variant": "high",
+        "skills": []
+      },
+      "designer": {
+        "model": "zai-coding-plan/glm-5.4",
+        "variant": "high",
+        "skills": []
+      },
+      "fixer": {
+        "model": "zai-coding-plan/glm-5.4",
+        "variant": "low",
+        "skills": []
+      },
+      "observer": {
+        "model": "zai-coding-plan/glm-5.3-flash",
         "variant": "low",
         "skills": []
       }
