@@ -41,7 +41,8 @@
   },
   "lsp": true,
   "plugins": [
-    "@slkiser/opencode-quota"
+    "@slkiser/opencode-quota",
+    "oh-my-opencode-slim"
   ],
   "provider": {
     "openai": {},
@@ -50,7 +51,9 @@
     "opencode-go": {},
     "opencode": {}
   },
-  "plugin": [
-    "oh-my-opencode-slim"
-  ]
+  "multiplexer": {
+    "type": "auto",
+    "layout": "main-vertical",
+    "main_pane_size": 60
+  }
 }
