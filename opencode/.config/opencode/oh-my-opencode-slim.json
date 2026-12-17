@@ -1,37 +1,37 @@
 {
   "$schema": "https://unpkg.com/oh-my-opencode-slim@latest/oh-my-opencode-slim.schema.json",
-  "preset": "zai",
+  "preset": "openai",
   "disabled_agents": [],
   "presets": {
     "openai": {
       "orchestrator": {
-        "model": "openai/gpt-6.1-sol",
-        "variant": "medium",
+        "model": "openai/gpt-6.3-astra",
+        "variant": "max",
         "skills": [
           "*"
         ]
       },
       "oracle": {
-        "model": "openai/gpt-6.1-sol",
-        "variant": "high",
+        "model": "openai/gpt-6.2-astra",
+        "variant": "max",
         "skills": [
           "simplify",
           "requesting-code-review"
         ]
       },
       "explorer": {
-        "model": "openai/gpt-6-luna",
-        "variant": "low",
+        "model": "openai/gpt-6.2-sol",
+        "variant": "medium",
         "skills": []
       },
       "designer": {
-        "model": "openai/gpt-6-luna",
+        "model": "openai/gpt-6.2-sol",
         "variant": "medium",
         "skills": []
       },
       "fixer": {
-        "model": "openai/gpt-6.1-sol",
-        "variant": "low",
+        "model": "openai/gpt-6.2-sol",
+        "variant": "max",
         "skills": []
       }
     },
@@ -124,7 +124,7 @@
         ]
       },
       "explorer": {
-        "model": "zai-coding-plan/glm-5.3-flash",
+        "model": "zai-coding-plan/glm-5.3",
         "variant": "high",
         "skills": []
       },
@@ -134,7 +134,7 @@
         "skills": []
       },
       "fixer": {
-        "model": "zai-coding-plan/glm-5.4",
+        "model": "zai-coding-plan/glm-5.3",
         "variant": "low",
         "skills": []
       },

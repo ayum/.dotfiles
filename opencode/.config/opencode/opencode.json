@@ -41,15 +41,57 @@
   },
   "lsp": true,
   "plugins": [
+    "-opencode.provider.openai-context-caps",
     "@slkiser/opencode-quota",
     "oh-my-opencode-slim"
   ],
-  "provider": {
+  "providers": {
     "openai": {},
     "zai": {},
     "kimi-code-plan-global": {},
     "opencode-go": {},
-    "opencode": {}
+    "opencode": {},
+    "cloudru": {
+      "name": "Cloud.ru",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://foundation-models.api.cloud.ru/v1",
+        "apiKey": "{file:~/.config/opencode/secrets/cloud.ru/api-key.txt}"
+      },
+      "models": {
+        "gigachat-4-37B": {
+          "modelID": "GigaChat/GigaChat-4-37B-A3",
+          "name": "GigaChat-4-37B-A3",
+          "capabilities": {
+            "tools": true,
+            "reasoning": { "supported": true },
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content",
+            "maxTokensField": "max_tokens"
+          },
+          "limit": {
+            "context": 262144
+          }
+        },
+        "gigachat-4-708B": {
+          "modelID": "GigaChat/GigaChat-4-708B-A41",
+          "name": "GigaChat-4-708B-A41",
+          "capabilities": {
+            "tools": true,
+            "reasoning": { "supported": true },
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content",
+            "maxTokensField": "max_tokens"
+          }
+        }
+      }
+    }
   },
   "multiplexer": {
     "type": "auto",
